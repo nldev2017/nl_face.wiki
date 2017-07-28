@@ -47,4 +47,4 @@ The development environment including machine, ssh and ftp
 | 192.168.99.33 | 15   | tianjin | Same as Login |
 | 192.168.99.33 | 5    | baikang | Same as Login |
 
-> __Note__: this service must be launched manually when restarting, see [TigerVNC Manual](TigerVNC-Manual.md) for details.
+> __Note__: this service must be launched manually when restarting, see [TigerVNC Manual](TigerVNC-Manual) for details.
